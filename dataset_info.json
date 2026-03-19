@@ -1,0 +1,16 @@
+{
+  "n_entity": 11429,
+  "n_relation": 1258,
+  "n_triples": 35855,
+  "n_train": 28685,
+  "n_valid": 3585,
+  "n_test": 3585,
+  "n_dim_classes": 14,
+  "n_dim_labeled_nonzero": 62,
+  "n_sym_relations": 0,
+  "n_inv_pairs": 0,
+  "n_ident_relations": 0,
+  "n_p3_rules": 0,
+  "split_seed": 42,
+  "split_ratio": "8:1:1"
+}
